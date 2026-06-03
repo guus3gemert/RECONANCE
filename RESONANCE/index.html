@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reconance</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app">
+
+<div class="topbar">
+
+    <img
+        id="statusImage"
+        class="status-image"
+        src="images/RECONANCE-Press_to_share.png"
+        alt="Status"
+    >
+
+    <div class="topbar-right">
+
+        <img
+            id="stopButton"
+            src="images/RECONANCE-Stop_practicing.png"
+            alt="Stop"
+            class="stop-image"
+        >
+
+        <button class="hamburger" onclick="openDrawer()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+
+</div>
+
+
+
+
+    <div class="content">
+
+        <div class="sheet-viewer">
+
+            <iframe
+                id="pdfViewer"
+                class="pdf-viewer">
+            </iframe>
+
+           <div id="placeholder" class="placeholder">
+
+           <h1 class="hero-title">
+               RECONANCE
+          </h1>
+
+           <p class="hero-subtitle">
+               Musical bridge between generations
+           </p>
+
+</div>
+
+        </div>
+
+    </div>
+
+    <div id="drawer" class="drawer">
+
+        <img
+         src="images/RECONANCE-logo.png"
+         alt="Reconance"
+         class="drawer-logo"
+>
+
+        <label class="upload-button">
+        Upload PDF
+       <input
+        type="file"
+        id="pdfUpload"
+        accept="application/pdf"
+        multiple>
+</label>
+
+<div id="pdfList" class="pdf-list"></div>
+
+        <button id="listenerButton" class="drawer-button">
+            Simulate Listener
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
